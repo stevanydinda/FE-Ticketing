@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #7f1d1d;
+  --primary-hover: #991b1b;
+  --secondary: #1e293b;
+  --accent: #d4af37;
+}
+
+body {
+  margin: 0;
+  background-color: #020617;
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}
